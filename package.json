@@ -1,0 +1,10 @@
+{
+  "name": "dz-store-scan-worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "scripts": { "start": "node index.js", "test": "node --test" },
+  "engines": { "node": ">=22" },
+  "dependencies": { "@supabase/supabase-js": "^2.45.4" }
+}
